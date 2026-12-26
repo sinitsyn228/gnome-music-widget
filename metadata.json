@@ -1,0 +1,6 @@
+{
+  "uuid": "music-widget@local",
+  "name": "Music Widget",
+  "description": "Desktop now-playing widget for Spotify via MPRIS.",
+  "shell-version": ["51"]
+}

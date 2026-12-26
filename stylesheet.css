@@ -1,0 +1,36 @@
+.music-widget-card {
+    background-color: rgba(28, 28, 30, 0.92);
+    border-radius: 20px;
+    padding: 24px;
+    spacing: 24px;
+    width: 592px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    color: #ffffff;
+}
+.music-widget-cover {
+    width: 232px;
+    height: 232px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.08);
+    background-size: cover;
+}
+.music-widget-placeholder { icon-size: 72px; color: rgba(235, 235, 245, 0.6); }
+.music-widget-title { font-size: 22px; font-weight: bold; color: #ffffff; text-align: center; }
+.music-widget-artist { font-size: 15px; color: rgba(235, 235, 245, 0.6); text-align: center; padding-top: 4px; }
+.music-widget-controls { spacing: 32px; padding: 26px 0; }
+.music-widget-button,
+.music-widget-button:hover,
+.music-widget-button:active,
+.music-widget-button:focus,
+.music-widget-button:checked,
+.music-widget-button:insensitive {
+    padding: 8px;
+    border-radius: 12px;
+    background-color: transparent;
+    color: #ffffff;
+    border: none;
+    box-shadow: none;
+}
+.music-widget-glyph { width: 40px; height: 40px; }
+.music-widget-bar { height: 18px; }
+.music-widget-time { font-size: 13px; color: rgba(235, 235, 245, 0.6); font-feature-settings: "tnum"; }
